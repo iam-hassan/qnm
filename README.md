@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@ranyitz](https://github.com/ranyitz) in [ranyitz/qnm](https://github.com/ranyitz/qnm).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 <p align="center">
   <img src="https://gist.githubusercontent.com/ranyitz/ede5da04d74ccd9d40fc8a804d9a7a1a/raw/644d69caaa3145ede932a67c86b27f1c051eb3c6/qnm-logo.svg" alt="qnm-logo"/>
 </p>
